@@ -28,3 +28,6 @@ Cada cambio va arriba, con la fecha, qué se hizo y para qué.
 - Funciona en celular, tablet y computadora, y se puede instalar con ícono.
 - Dinerito: primer diseño propuesto, pendiente de aprobación.
 - El progreso se guarda en el dispositivo. Para el prototipo, las misiones se abren seguidas; en el panel de padres se puede activar "una misión por día".
+
+## 20-dic-2026
+- App cerrada por orden de Alejandro: solo queda el aviso «Acceso cerrado» con el WhatsApp 310. La versión anterior está en el historial de git.
